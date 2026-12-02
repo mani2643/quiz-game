@@ -40,7 +40,7 @@ function App(){
             </header>
 
             <div className="flashcard">
-                <h2>{ currentCard.front }</h2>
+                <h4>{ currentCard.front }</h4>
             </div>
 
             <div className="answers">

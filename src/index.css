@@ -35,11 +35,13 @@ button {
   font: inherit;
 }
 
-.app {
-  min-height: 100vh;
+.App {
+  /* min-height: 100vh;
   display: grid;
   place-items: center;
-  padding: 2rem;
+  padding: 2rem; */
+  width:100%;
+  max-width:550px;
 }
 
 main {
@@ -76,9 +78,9 @@ header strong {
   font-size: 0.9rem;
 }
 
-.flashcard h2 {
+.flashcard h4 {
   color: var(--primary-color);
-  font-size: clamp(2rem, 8vw, 3.5rem);
+  font-size: 1.5rem;
   word-break: break-word;
 }
 
@@ -133,6 +135,9 @@ header strong {
     flex-direction: column;
   }
 
+  .flashcard h4{
+    font-size:1.25rem;
+  }
   .scoreboard {
     width: 100%;
   }
