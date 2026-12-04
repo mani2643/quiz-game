@@ -22,7 +22,11 @@ function App(){
         if(selectedAnswer === currentCard.back){
             setScore(score+1);
         }else{
-            setScore(0);
+            if((score-1)<0){
+                setScore(0);
+            }else{
+                setScore(score-1);
+            }
         }
 
         setTimeout(()=>{
